@@ -22,17 +22,17 @@ echo " host , port "
 https://www.linuxjournal.com/content/more-using-bashs-built-devtcp-file-tcpip
 
 # Deliverable 4. 
-``bash 
+```bash 
 sudo nmap 10.0.5.31
 ```
 
 # Deliverable 5.
-``bash 
+```bash 
 sudo nmap 10.0.5.31 -p 22
 ```
 
 # Deliverable 7.
-``bash 
+```bash 
 sudo nmap -pn 10.0.5.31 -p 3389
 ```
 
