@@ -32,3 +32,8 @@ Here I added the -sV option but I Used specific ports:
 # Deliverable 9.
 Here I added -A option:
 `sudo nmap 10.0.17.151 -A -p 135,139,445,3389`
+
+
+
+# reflection
+This lab was easy I learned all of these stuff over the summer so there is nothing new to me.
